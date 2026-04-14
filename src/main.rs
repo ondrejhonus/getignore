@@ -5,6 +5,7 @@ use std::fs::{File, OpenOptions};
 use std::io::Write;
 
 #[derive(Parser)]
+#[command(arg_required_else_help = true)]
 struct Args {
     enviroment: Option<String>,
     #[arg(short, long)]
